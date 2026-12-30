@@ -13,7 +13,7 @@
 <br/>
 
 <div align="center">
-  &nbsp;·&nbsp; NTUT Information Management '26 
+  &nbsp; NTUT Information Management '26 
 </div>
 
 <br/>
